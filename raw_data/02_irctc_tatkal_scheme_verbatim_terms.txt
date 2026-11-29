@@ -1,0 +1,42 @@
+INDIAN RAILWAY CATERING AND TOURISM CORPORATION LTD.
+(A Government of India Enterprise)
+
+SCHEME CONDITIONS & BOOKING GUIDELINES: TATKAL & PREMIUM TATKAL SCHEME
+
+1. BOOKING TIMINGS AND ADVANCE RESERVATION PERIOD (ARP)
+1.1 Tatkal bookings open at 10:00 hours IST for Air-Conditioned (AC) classes (viz. 2A, 3A, CC, 3E, EC) on the day prior to the date of journey from the train originating station.
+1.2 Tatkal bookings open at 11:00 hours IST for Non-AC classes (viz. SL, 2S) on the day prior to the date of journey from the train originating station.
+1.3 In case a train originates on day X, but reaches the passenger's boarding station on day X+1 or X+2, Tatkal booking will open on day X-1 at the specified timings based on train originating date, not boarding date.
+
+2. PASSENGER QUOTA AND RESTRICTIONS
+2.1 A maximum of four (4) passengers per PNR can be booked under the Tatkal scheme.
+2.2 No concession of any kind (Senior Citizen, Divyangjan, Student, Accredited Journalist, or Medical Patient) is permissible in Tatkal quota bookings.
+2.3 Authorized Travel Agents (RTSAs, IRCTC Agents, YTSKs) are strictly barred from booking Tatkal tickets during the first thirty (30) minutes of opening:
+    - 10:00 AM to 10:30 AM for AC classes.
+    - 11:00 AM to 11:30 AM for Non-AC classes.
+Any booking attempted by agents during this prohibited window will result in automated PNR suspension and terminal de-allocation.
+
+3. TATKAL CHARGES STRUCTURE
+Tatkal charges are fixed as a percentage of fare at the rate of 10% of basic fare for Second Class (2S) and 30% of basic fare for all other classes, subject to minimum and maximum distance thresholds:
+Class              Min Charge (INR)    Max Charge (INR)    Min Distance (Km)
+Second (2S)        10.00               15.00               100
+Sleeper (SL)       100.00              200.00              500
+AC Chair Car (CC)  125.00              225.00              250
+AC 3 Tier (3A)     200.00              400.00              500
+AC 2 Tier (2A)     400.00              500.00              500
+Executive (EC)     400.00              500.00              250
+
+4. CANCELLATION AND REFUND RULES FOR TATKAL
+4.1 No refund of fare shall be granted on cancellation of confirmed Tatkal tickets.
+4.2 For contingency cancellation of confirmed Tatkal tickets, full refund of fare and Tatkal charges shall be granted only in the following exceptional circumstances:
+    (a) If the train is delayed by more than three (3) hours at the passenger's journey originating station.
+    (b) If the train is planned to run by a diverted route and the passenger does not wish to travel.
+    (c) If the train is planned to run by a diverted route and the passenger's boarding station or destination station or both are not on the diverted route.
+    (d) In case of non-attachment of the coach in which Tatkal accommodation was reserved and equivalent alternate accommodation cannot be provided.
+4.3 For Waitlisted Tatkal (TQWL) tickets: Refund will be processed after deduction of clerkage charges of INR 60.00 per passenger if cancelled up to thirty minutes prior to scheduled departure.
+
+5. SPECIAL PROVISIONS FOR PREMIUM TATKAL (PT) SCHEME
+5.1 Premium Tatkal operates on Dynamic Pricing model where fare increases incrementally with booking demand.
+5.2 Only Confirmed or RAC tickets are booked under Premium Tatkal. No waitlisted tickets are issued.
+5.3 Absolutely NO refund is permissible on cancellation of Premium Tatkal tickets under any personal circumstances whatsoever.
+5.4 Booking under PT quota requires mandatory entry of at least one valid identity card number (Aadhaar, Passport, PAN Card, Voter ID, Driving License) per PNR.

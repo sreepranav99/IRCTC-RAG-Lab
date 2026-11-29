@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Q1_Gazette_2015_3A",
+    "category": "Statutory Fee + Condition",
+    "question": "What is the cancellation charge for a confirmed AC 3-Tier ticket if cancelled 3 days before departure?",
+    "ground_truth": "Under Rule 6(1) of the 2015 Rules, cancelling more than 48 hours in advance incurs a flat minimum cancellation charge of ₹180 per passenger for AC 3-Tier."
+  },
+  {
+    "id": "Q2_Amendment_2026_VandeBharat",
+    "category": "Latest 2026 Amendment (Exact Token)",
+    "question": "What did G.S.R. 41(E) introduce for Vande Bharat Sleeper Express cancellation within 8 hours before departure?",
+    "ground_truth": "Under Gazette Notification G.S.R. 41(E) inserting Rule 6A, no refund of fare (0% refund) is granted on confirmed Vande Bharat Sleeper tickets cancelled within 8 hours before scheduled departure."
+  },
+  {
+    "id": "Q3_Circular_34_Luggage",
+    "category": "Table + Penalty Rule",
+    "question": "What is the free luggage allowance for AC 2-Tier and what is the penalty multiplier for unbooked excess luggage?",
+    "ground_truth": "Under Commercial Circular No. 34 of 2018, AC 2-Tier has a free allowance of 50 Kgs (plus 10 Kgs marginal allowance). Unbooked excess luggage beyond the marginal allowance is charged at 6 times the normal luggage scale rates, with a minimum penalty of ₹50."
+  },
+  {
+    "id": "Q4_Circular_10_ARP",
+    "category": "Latest 2024 Circular (Exact Code)",
+    "question": "According to Commercial Circular No. 10 of 2024, what is the revised Advance Reservation Period (ARP) and when did it take effect?",
+    "ground_truth": "Commercial Circular No. 10 of 2024 reduced the Advance Reservation Period (ARP) from 120 days down to 60 days (excluding the day of journey), effective from November 1, 2024."
+  },
+  {
+    "id": "Q5_PIB_Semantic_Floods",
+    "category": "Semantic / Synonym Retrieval",
+    "question": "Will I get a refund automatically if my train is cancelled due to floods or track accidents, and do I need to file a TDR?",
+    "ground_truth": "Yes, in the event of total train cancellation due to accidents, breaches, or strikes, the full fare on e-tickets is credited automatically without any deduction or need to file a TDR."
+  },
+  {
+    "id": "Q6_Tatkal_Contingency",
+    "category": "Negative Condition + Exception",
+    "question": "Can I get a refund on a confirmed Tatkal ticket if the train is running 4 hours late?",
+    "ground_truth": "Normally confirmed Tatkal tickets have no refund, but under contingency cancellation rules, a full refund of fare and Tatkal charges is granted if the train is delayed by more than 3 hours at the passenger's journey originating station."
+  }
+]

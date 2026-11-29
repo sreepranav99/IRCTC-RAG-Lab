@@ -1,0 +1,7 @@
+.env
+data/
+raw_data/
+eval_questions.json
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,36 @@
+INDIAN RAILWAY CATERING AND TOURISM CORPORATION LTD.
+CUSTOMER GRIEVANCE AND ELECTRONIC REFUND DISPENSATION PROCEDURE
+
+POLICY GUIDELINES FOR FILING TICKET DEPOSIT RECEIPT (TDR) FOR E-TICKETS
+
+1. GENERAL PROVISIONS GOVERNING TDR FILING
+1.1 Where an e-ticket cannot be cancelled online via normal cancellation due to chart preparation or special operational exigencies, passengers must file an online Ticket Deposit Receipt (TDR) on the IRCTC portal within the stipulated time frames.
+1.2 Filing of TDR does not guarantee an immediate or unconditional refund. Every TDR claim is transmitted electronically to the concerned Zonal Railway Chief Commercial Manager (Refunds) [CCM-Refunds] for auditing against train charts, Guard certificates, and station logs.
+1.3 Processing of TDR refunds normally requires 30 to 90 working days from the date of filing.
+
+2. SCHEDULE OF REASONS AND APPLICABLE TIME LIMITS FOR FILING TDR
+
+REASON 1: Train Cancelled by Railways
+- Applicable Timeline: TDR filing not required for e-tickets. Full refund is processed automatically. If customer files TDR, it must be filed within three (3) days of scheduled departure.
+- Admissible Refund: 100% of basic fare and reservations charges.
+
+REASON 2: Train Running Late by More Than Three (3) Hours and Passenger Did Not Travel
+- Applicable Timeline: TDR must be filed strictly BEFORE the actual departure of the train from the passenger's boarding station.
+- Admissible Refund: Full refund of fare with zero cancellation deduction.
+- Note: If TDR is submitted after actual train departure, the claim is summarily rejected by Railway Administration.
+
+REASON 3: Difference of Fare in Case of Lower Class Travel / Coach Not Attached
+- Applicable Timeline: TDR must be filed within seventy-two (72) hours of the actual arrival of the train at the passenger's destination station.
+- Mandatory Proof: Passenger must obtain a physical Certificate from the Train Ticket Examiner (TTE) specifying the actual coach and class travelled, and submit the same online.
+
+REASON 4: AC Failure in Air-Conditioned Coach for Part of Journey
+- Applicable Timeline: TDR must be filed within seventy-two (72) hours of arrival of train at destination station.
+- Admissible Refund: Difference between the fare paid for AC class and the corresponding Non-AC Sleeper fare for the specific distance where AC was inoperative, supported by TTE certificate.
+
+REASON 5: Party Partially Confirmed / Partially Waitlisted and All Passengers Opted Not to Travel
+- Applicable Timeline: TDR must be filed at least thirty (30) minutes prior to the scheduled departure of the train.
+- Admissible Refund: Full refund minus clerkage fee of INR 60.00 per passenger for both confirmed and waitlisted passengers, provided all members cancel together.
+
+REASON 6: Passenger Could Not Travel Due to Reservation Chart Not Prepared or Diversion of Train
+- Applicable Timeline: TDR must be filed within seventy-two (72) hours of scheduled departure.
+- Admissible Refund: Subject to verification of non-travel from PRS uncharting records.

@@ -1,0 +1,31 @@
+PRESS INFORMATION BUREAU
+GOVERNMENT OF INDIA
+MINISTRY OF RAILWAYS
+
+12-November-2015 18:45 IST
+
+NEW REFUND RULES AND INTRODUCTION OF TWO-CHART PREPARATION SYSTEM TO BENEFIT BONAFIDE RAIL PASSENGERS
+
+The Ministry of Railways has implemented comprehensive revisions to the Railway Passengers (Cancellation of Ticket and Refund of Fare) Rules with effect from 12th November, 2015. 
+
+Salient features and administrative rationale:
+
+1. RATIONALE BEHIND REVISION OF CANCELLATION TIMELINES
+To discourage ticket touts, agents, and unscrupulous elements from cornering confirmed accommodation and cancelling tickets at the last minute, the cancellation windows and deduction percentages have been rationalised. Under the revised framework, passengers seeking to cancel reserved tickets must do so well in advance to enable genuine waitlisted passengers to secure confirmed berths.
+
+2. TIMELINES FOR CHART PREPARATION
+Indian Railways has introduced a streamlined two-charting system across all passenger reservation systems (PRS):
+- First Reservation Chart: The first chart shall be finalized at least four (4) hours prior to the scheduled departure of the train from the originating station or remote location station.
+- Booking Window between Charts: Berths becoming vacant after the preparation of the first reservation chart shall be made available on PRS internet portals as well as current booking counters at railway stations.
+- Second and Final Chart: The second reservation chart shall be prepared between thirty (30) minutes and five (5) minutes before the scheduled departure of the train. No bookings or cancellations through PRS counters shall be accepted after the second chart is generated.
+
+3. IMPORTANT CLARIFICATIONS ON E-TICKETS
+(i) No counter physical cancellation: E-tickets cannot be cancelled at railway station reservation counters. Cancellation of e-tickets must be effected through the IRCTC official website or mobile application only.
+(ii) Automatic refund on unconfirmed e-tickets: In case an e-ticket remains on the waiting list after the preparation of the final reservation chart, the names of all such waitlisted passengers are automatically erased from the reservation chart. Such passengers are NOT permitted to board the train. The fare is refunded automatically and credited back to the customer's bank account or payment gateway within 3 to 5 banking working days without any requirement to file a Ticket Deposit Receipt (TDR).
+(iii) Partially Confirmed Tickets: Where some passengers on a single PNR are confirmed and others remain on RAC or Waiting List, a cancellation or online TDR must be filed for all passengers at least thirty (30) minutes before the scheduled departure of the train to obtain admissible refund for the waitlisted passengers.
+
+4. AUTOMATIC REFUNDS FOR TRAINS CANCELLED
+In the event of total cancellation of a train due to accidents, breaches, strikes, or administrative contingencies, the full fare on e-tickets is credited automatically by IRCTC back into the passenger's account without any deduction or need for filing a TDR.
+
+Release ID: 130397
+(Release ends)
