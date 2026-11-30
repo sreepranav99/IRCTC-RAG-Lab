@@ -49,15 +49,17 @@ All configurations were evaluated against a locked 6-question golden benchmark c
 ## Project Structure
 
 ```text
+├── raw_data/                 # 7 official Indian Railways / IRCTC documents
 ├── src/
 │   ├── chunkers.py           # Fixed, Recursive, and Structure-Aware splitters
 │   ├── vector_store.py       # ChromaDB + BM25 + RRF + Cross-Encoder Reranker
 │   ├── query_expansion.py    # HyDE (Generated Answer) & Multi-Query Expansion
 │   ├── rag_pipeline.py       # Grounded OpenAI generation
 │   └── evaluator.py          # Official Ragas evaluator with RunConfig
+├── eval_questions.json       # 6 locked golden benchmark questions & ground truths
 ├── app.py                    # Streamlit UI (Interactive Lab + Benchmark Leaderboard)
 ├── .env.example              # Environment variable template
-└── .gitignore                # Excludes .env, raw_data/, data/, eval_questions.json
+└── .gitignore                # Excludes .env, data/, __pycache__/
 ```
 
 ---
@@ -69,8 +71,7 @@ All configurations were evaluated against a locked 6-question golden benchmark c
    cp .env.example .env
    # Add your OPENAI_API_KEY inside .env
    ```
-2. **Add your `.txt` source documents** inside `raw_data/` and golden test set in `eval_questions.json`.
-3. **Launch the Streamlit UI:**
+2. **Launch the Streamlit UI:**
    ```bash
    streamlit run app.py
    ```
