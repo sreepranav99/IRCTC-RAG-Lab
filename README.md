@@ -30,12 +30,12 @@ All configurations were evaluated against a locked 6-question golden benchmark c
 
 | Stage | Chunking | Retrieval | Query Expansion | Chunks | Context Precision | Faithfulness | Answer Relevancy | Context Recall | Answer Correctness |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1. Baseline** | Fixed-Size (200 chars) | Dense Vector (ChromaDB) | None | 125 | 0.375 | 0.917 | 0.286 | 0.583 | 0.475 |
+| **1. Baseline (Fixed + Dense)** | Fixed-Size (200 chars) | Dense Vector (ChromaDB) | None | 125 | 0.375 | 0.917 | 0.286 | 0.583 | 0.475 |
 | **2. Recursive + Hybrid** | Recursive Character (450 chars) | Hybrid (Dense + BM25 + RRF) | None | 71 | 0.333 | 0.764 | 0.715 | 0.833 | 0.417 |
 | **3. Structure + Hybrid** | Structure-Aware (Clause Regex) | Hybrid (Dense + BM25 + RRF) | None | 48 | 0.472 | **1.000** | 0.863 | 0.917 | 0.313 |
-| **4. + HyDE** | Structure-Aware (Clause Regex) | Hybrid (Dense + BM25 + RRF) | HyDE (Hypothetical Answer) | 48 | 0.555 | 0.875 | 0.861 | **1.000** | 0.429 |
-| **5. Multi-Query + Rerank** | Structure-Aware (Clause Regex) | Hybrid RRF + Cross-Encoder Rerank | Multi-Query (Combined) | 48 | 0.764 | 0.875 | 0.841 | **1.000** | 0.651 |
-| **6. Best Pipeline 🏆** | Structure-Aware (Clause Regex) | Hybrid RRF + Cross-Encoder Rerank | HyDE (Hypothetical Answer) | 48 | **0.820** | 0.850 | **0.889** | **1.000** | **0.656** |
+| **4. Structure + Hybrid + HyDE** | Structure-Aware (Clause Regex) | Hybrid (Dense + BM25 + RRF) | HyDE (Hypothetical Answer) | 48 | 0.555 | 0.875 | 0.861 | **1.000** | 0.429 |
+| **5. Multi-Query + Hybrid + Rerank** | Structure-Aware (Clause Regex) | Hybrid RRF + Cross-Encoder Rerank | Multi-Query (Combined) | 48 | 0.764 | 0.875 | 0.841 | **1.000** | 0.651 |
+| **6. Best: HyDE + Hybrid + Rerank 🏆** | Structure-Aware (Clause Regex) | Hybrid RRF + Cross-Encoder Rerank | HyDE (Hypothetical Answer) | 48 | **0.820** | 0.850 | **0.889** | **1.000** | **0.656** |
 
 ### Key Engineering Findings
 * **Chunking:** Fixed and Recursive splitters severed legal conditions (e.g., *"more than 48 hours"*) from fee schedules (`₹180 for AC 3-Tier`). Structure-aware chunking reduced fragments from `125` to `48` self-contained clauses.
