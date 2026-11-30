@@ -8,7 +8,10 @@ from src.chunkers import load_and_chunk_documents
 from src.vector_store import RailwayVectorStore
 from src.rag_pipeline import generate_answer
 from src.evaluator import OfficialRagasEvaluator
-from src.query_expansion import expand_query_with_generated_answer
+from src.query_expansion import (
+    expand_query_with_generated_answer,
+    expand_query_with_multi_queries,
+)
 
 # Page Config
 st.set_page_config(
@@ -74,10 +77,14 @@ with st.sidebar:
     )
 
     st.subheader("3. Query Expansion")
-    use_query_expansion = st.checkbox(
-        "Enable HyDE (Generated Answer)",
-        value=False,
-        help="Generates a hypothetical policy excerpt to bridge terminology gaps before searching."
+    expansion_mode = st.selectbox(
+        "Select Expansion Method",
+        ["none", "hyde", "multi_combined"],
+        format_func=lambda x: {
+            "none": "None",
+            "hyde": "HyDE (Generated Answer)",
+            "multi_combined": "Multi-Query (Combined Final Query)",
+        }[x]
     )
 
     top_k = st.slider("Top-K Chunks to Retrieve", min_value=1, max_value=6, value=4)
@@ -124,12 +131,20 @@ with tab1:
             st.warning("Please enter a question.")
         else:
             search_query = user_query
-            if use_query_expansion:
+
+            if expansion_mode == "hyde":
                 with st.spinner("Expanding query with generated hypothetical answer (HyDE)..."):
                     exp_res = expand_query_with_generated_answer(user_query, api_key=api_key, model_name=model_name)
                     search_query = exp_res["expanded_query"]
                 with st.expander("✨ Expanded Query (Generated Hypothetical Answer)", expanded=True):
                     st.write(exp_res["hypothetical_answer"])
+
+            elif expansion_mode == "multi_combined":
+                with st.spinner("Generating 3 query variations and combining into final query..."):
+                    exp_res = expand_query_with_multi_queries(user_query, api_key=api_key, model_name=model_name)
+                    search_query = exp_res["combined_query"]
+                with st.expander("✨ Expanded Combined Query (Original + 3 Variations)", expanded=True):
+                    st.text(search_query)
 
             with st.spinner("Retrieving chunks and generating grounded answer..."):
                 retrieved = vector_store.retrieve(search_query, mode=retrieval_mode, top_k=top_k)
@@ -165,7 +180,11 @@ with tab2:
 
     st.dataframe(pd.DataFrame(eval_data)[["id", "category", "question"]], use_container_width=True)
 
-    exp_label = "HyDE (Gen Answer)" if use_query_expansion else "None"
+    exp_label = {
+        "none": "None",
+        "hyde": "HyDE (Gen Answer)",
+        "multi_combined": "Multi-Query (Combined)",
+    }[expansion_mode]
     st.markdown(f"**Current Active Configuration:** Chunker = `{chunk_label}` | Retriever = `{retrieval_mode}` | Expansion = `{exp_label}` | Top-K = `{top_k}` | Model = `{model_name}`")
 
     if st.button("🚀 Run Full Official Ragas Benchmark", type="primary"):
@@ -179,7 +198,9 @@ with tab2:
                 gt = item["ground_truth"]
                 
                 search_q = q
-                if use_query_expansion:
+                if expansion_mode == "multi_combined":
+                    search_q = expand_query_with_multi_queries(q, api_key=api_key, model_name=model_name)["combined_query"]
+                elif expansion_mode == "hyde":
                     search_q = expand_query_with_generated_answer(q, api_key=api_key, model_name=model_name)["expanded_query"]
                     
                 retrieved = vector_store.retrieve(search_q, mode=retrieval_mode, top_k=top_k)
