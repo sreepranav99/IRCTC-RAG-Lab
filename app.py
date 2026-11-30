@@ -69,10 +69,11 @@ with st.sidebar:
     st.subheader("2. Retrieval Method (ChromaDB)")
     retrieval_mode = st.selectbox(
         "Select Retriever",
-        ["dense", "hybrid"],
+        ["dense", "hybrid", "hybrid_rerank"],
         format_func=lambda x: {
             "dense": "Pure Dense Vector (ChromaDB)",
-            "hybrid": "Hybrid (ChromaDB + BM25 + RRF)"
+            "hybrid": "Hybrid (ChromaDB + BM25 + RRF)",
+            "hybrid_rerank": "Hybrid + Cross-Encoder Reranker (2-Stage)"
         }[x]
     )
 
@@ -147,7 +148,7 @@ with tab1:
                     st.text(search_query)
 
             with st.spinner("Retrieving chunks and generating grounded answer..."):
-                retrieved = vector_store.retrieve(search_query, mode=retrieval_mode, top_k=top_k)
+                retrieved = vector_store.retrieve(search_query, mode=retrieval_mode, top_k=top_k, rerank_query=user_query)
                 answer = generate_answer(user_query, retrieved, api_key=api_key, model_name=model_name)
 
             st.subheader("💡 Generated Answer")
@@ -203,7 +204,7 @@ with tab2:
                 elif expansion_mode == "hyde":
                     search_q = expand_query_with_generated_answer(q, api_key=api_key, model_name=model_name)["expanded_query"]
                     
-                retrieved = vector_store.retrieve(search_q, mode=retrieval_mode, top_k=top_k)
+                retrieved = vector_store.retrieve(search_q, mode=retrieval_mode, top_k=top_k, rerank_query=q)
                 ans = generate_answer(q, retrieved, api_key=api_key, model_name=model_name)
                 records.append({
                     "id": item["id"],

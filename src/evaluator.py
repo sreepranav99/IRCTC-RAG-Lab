@@ -2,6 +2,7 @@ from typing import List, Dict
 import pandas as pd
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from ragas import evaluate, EvaluationDataset, SingleTurnSample
+from ragas.run_config import RunConfig
 from ragas.llms import LangchainLLMWrapper
 from ragas.embeddings import LangchainEmbeddingsWrapper
 from ragas.metrics import (
@@ -25,6 +26,7 @@ class OfficialRagasEvaluator:
         lc_emb = OpenAIEmbeddings(model="text-embedding-3-small", api_key=api_key)
         self.evaluator_llm = LangchainLLMWrapper(lc_llm)
         self.evaluator_embeddings = LangchainEmbeddingsWrapper(lc_emb)
+        self.run_config = RunConfig(max_workers=4, timeout=120, max_retries=5)
 
     def evaluate_single_query(self, question: str, answer: str, contexts: List[str]) -> Dict[str, float]:
         """
@@ -48,6 +50,7 @@ class OfficialRagasEvaluator:
             metrics=metrics,
             llm=self.evaluator_llm,
             embeddings=self.evaluator_embeddings,
+            run_config=self.run_config,
             raise_exceptions=False,
         )
         df = result.to_pandas()
@@ -88,6 +91,7 @@ class OfficialRagasEvaluator:
             metrics=metrics,
             llm=self.evaluator_llm,
             embeddings=self.evaluator_embeddings,
+            run_config=self.run_config,
             raise_exceptions=False,
         )
         return result.to_pandas()
